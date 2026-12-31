@@ -44,7 +44,7 @@ VCMR/
 
 ## Getting the Data
 
-VCMR is trained on a large-scale dataset of 20150 music video clips, downloaded from YouTube in MPEG-4 high-resolution format. The unique codes of the utilized videos can be found at ``video_list.txt``. To reproduce the dataset, run ``preprocess_data.py``.
+VCMR is trained on a large-scale dataset of 20150 music video clips, downloaded from YouTube in MPEG-4 high-resolution format. The unique codes of the utilized videos can be found at ``video_list.txt``. Each line is a YouTube video ID, so the videos can be downloaded with a tool such as [yt-dlp](https://github.com/yt-dlp/yt-dlp) (some may no longer be available) and then processed as described below.
 
 For each video we isolate the middle 2 minutes of its content. To avoid non-official clips (e.g., amateur covers, lyric videos) we keep track of the scenes and discard those clips that include a scene of more than 30 seconds. For the music encoder we extract the audio component in WAV mono format at 16 kHz and split it at 8 segments of 15 seconds. For the visual encoder we extract CLIP embeddings from frames at 5 fps and average the resulting 512-D feature vectors per second.
 
