@@ -3,6 +3,11 @@
 <div align="center">
 
 # VCMR: Video-Conditioned Music Representations
+
+[![ICASSP 2023](https://img.shields.io/badge/ICASSP-2023-4b44ce.svg)](https://doi.org/10.1109/ICASSP49357.2023.10094915)
+[![arXiv](https://img.shields.io/badge/arXiv-2210.15828-b31b1b.svg)](https://arxiv.org/abs/2210.15828)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 This repository is the official implementation of the VCMR project.
   
 </div>
